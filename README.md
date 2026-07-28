@@ -64,7 +64,9 @@ Time spent: **TODO** hours
 
 ## Video Walkthrough
 
-[Final walkthrough will be added after testing.]
+Watch the complete Cyber Intelligence Hub walkthrough here:
+
+https://www.loom.com/share/2005124e8d1e452b90776665ae71b4c6
 
 ## Notes
 
